@@ -1,0 +1,38 @@
+Retail Basket Analysis
+
+Language: Python 3.10+
+Frontend: Streamlit
+Data Processing: Pandas, NumPy
+Market Basket Mining: Apriori algorithm
+Visualization: Plotly
+Output: CSV, HTML reports
+
+Software features
+- Upload retail transaction datasets in CSV format.
+- Analyze orders, products, quantities, and revenue.
+- Discover frequently purchased product combinations.
+- Run Apriori frequent-itemset mining.
+- Generate association rules with support, confidence, and lift.
+- Identify top-selling and frequently purchased products.
+- Visualize product associations and basket-size distributions.
+- Explore product bundling and cross-selling opportunities.
+- Filter association rules by minimum support, confidence, and lift.
+- Export frequent itemsets, association rules, and transaction summaries.
+- Generate an HTML analytics report.
+- Use a built-in demonstration dataset.
+
+
+How to install and run
+Step 1: Download and extract the ZIP file.
+Step 2: Open the extracted folder in VS Code or a terminal.
+Step 3: Install dependencies:
+Bash
+python -m pip install -r requirements.txt
+
+Step 4: Launch the application:
+Bash 
+python -m streamlit run app.py
+
+Step 5: Open http://localhost:8501 in your browser.
+Step 6: Upload your retail transaction CSV or use the built-in synthetic dataset.
+Step 7: Configure the minimum support, confidence, lift, and maximum itemset size to generate association rules.
